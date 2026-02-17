@@ -1,100 +1,87 @@
-PalindromeChecker
+Palindrome Checker App – UC2
+Use Case 2: Print a Hardcoded Palindrome Result
 Objective
 
-The objective of the Palindrome Checker App is to design a simple Java-based console application that introduces users to basic Java programming concepts while solving a real-world logical problem — checking whether a given input is a palindrome or not.
+The objective of Use Case 2 (UC2) is to check whether a hardcoded string is a palindrome and display the result on the console.
+This use case focuses on understanding basic string manipulation and conditional logic in Java.
 
-This project focuses on clarity, structured flow, and beginner-friendly implementation.
+Description
 
-Running Procedure
+In this use case, a predefined string is stored in a variable.
+The program reverses the string using a loop and compares it with the original string to determine whether it is a palindrome.
 
-Open the project in any Java-supported IDE (IntelliJ IDEA, Eclipse, or VS Code).
+Actor
 
-Compile the Java file using the Java compiler.
+User
 
-Run the main() method of the class.
+Flow of Execution
 
-The application starts and displays the welcome screen.
+Program execution starts from the main() method.
 
-The user proceeds with different use cases of the application.
+A hardcoded string is assigned to a variable.
 
-Flow of the Project
+The string is reversed using a for loop.
 
-Application starts execution from the main() method.
+The original string is compared with the reversed string.
 
-Welcome screen and application details are displayed.
+If both strings are equal, the string is a palindrome.
 
-User is guided to different use cases.
+The result is printed on the console.
 
-Input is taken from the user.
+Program execution ends.
 
-Logical processing is performed.
+Input
 
-Output is displayed based on the logic.
+Hardcoded string: "madam"
 
-Application terminates.
+Output
 
-Topics Covered
+Displays whether the given string is a palindrome or not.
 
-Java Class and Object
+Example:
 
-main() Method
+The string "madam" is a palindrome.
 
-Standard Output (System.out.println)
+Key Concepts Used
 
-Control Flow
+Class
 
-String Manipulation
+Main Method
 
-Loops
+Static Keyword
 
-Conditional Statements
+String
 
-User Input Handling
+String Literal
 
-Palindrome Logic
+For Loop
 
-Use Cases
-Use Case 1: Application Initialization
+Conditional Statement (if-else)
 
-Displays application title and metadata.
+String Comparison (equals())
 
-Confirms successful startup of the application.
+Console Output (System.out.println)
 
-Code Reference:
+Source Code Reference
+public class uc2 {
+public static void main(String[] args) {
 
-public class uc1 {
-public static void main(String[] args){
-System.out.println("=======================================");
-System.out.println("          Welcome to palindrome checker         ");
-System.out.println("=======================================");
-System.out.println("Application name : Palindrome Checker App");
-System.out.println("Version        :1.0.0");
-System.out.println("Author         : Arghya");
-System.out.println("=======================================");
-System.out.println("Application started Successfully");
+        String word = "madam";
+        String reversed = "";
+
+        for (int i = word.length() - 1; i >= 0; i--) {
+            reversed = reversed + word.charAt(i);
+        }
+
+        if (word.equals(reversed)) {
+            System.out.println("The string \"" + word + "\" is a palindrome.");
+        } else {
+            System.out.println("The string \"" + word + "\" is not a palindrome.");
+        }
+    }
 }
-}
-
-Use Case 2: Palindrome Checking
-
-This use case checks whether a given input (string or number) is a palindrome.
-
-Working of Use Case 2
-
-The user is prompted to enter a value.
-
-The input is stored in a variable.
-
-The input is reversed using a loop or string methods.
-
-The original value is compared with the reversed value.
-
-If both values match, the input is a palindrome.
-
-Otherwise, it is not a palindrome.
-
-The result is displayed to the user.
 
 Conclusion
 
-The Palindrome Checker project demonstrates how basic Java concepts can be combined to build a meaningful console-based application. It helps beginners understand program structure, logical thinking, and real-world problem solving using Java.
+Use Case 2 demonstrates how a simple Java program can solve a logical problem using loops and conditional statements.
+It strengthens understanding of string handling and control flow in Java.
