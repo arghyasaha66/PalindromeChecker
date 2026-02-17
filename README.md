@@ -1,38 +1,33 @@
-Palindrome Checker App – UC2
-Use Case 2: Print a Hardcoded Palindrome Result
+Palindrome Checker App – UC3
+Use Case 3: Palindrome Check Using String Reverse
 Objective
 
-The objective of Use Case 2 (UC2) is to check whether a hardcoded string is a palindrome and display the result on the console.
-This use case focuses on understanding basic string manipulation and conditional logic in Java.
+The objective of Use Case 3 (UC3) is to determine whether a given string is a palindrome by reversing the string and comparing it with the original string.
 
 Description
 
-In this use case, a predefined string is stored in a variable.
-The program reverses the string using a loop and compares it with the original string to determine whether it is a palindrome.
-
-Actor
-
-User
+In this use case, a string is stored in a variable and reversed using a for loop.
+The reversed string is then compared with the original string using the equals() method to verify whether the string is a palindrome.
 
 Flow of Execution
 
 Program execution starts from the main() method.
 
-A hardcoded string is assigned to a variable.
+A string value is assigned to the input variable.
 
-The string is reversed using a for loop.
+The string is iterated in reverse order using a loop.
+
+A reversed string is constructed character by character.
 
 The original string is compared with the reversed string.
 
-If both strings are equal, the string is a palindrome.
-
-The result is printed on the console.
+The result is displayed on the console.
 
 Program execution ends.
 
 Input
 
-Hardcoded string: "madam"
+String value: "level"
 
 Output
 
@@ -40,7 +35,7 @@ Displays whether the given string is a palindrome or not.
 
 Example:
 
-The string "madam" is a palindrome.
+The string "level" is a palindrome.
 
 Key Concepts Used
 
@@ -52,7 +47,9 @@ Static Keyword
 
 String
 
-String Literal
+String Immutability
+
+String Concatenation (+)
 
 For Loop
 
@@ -62,26 +59,29 @@ String Comparison (equals())
 
 Console Output (System.out.println)
 
+Data Structure Used
+
+String
+
 Source Code Reference
-public class uc2 {
+public class uc3 {
 public static void main(String[] args) {
+String input = "level";
+String reversed = "";
 
-        String word = "madam";
-        String reversed = "";
-
-        for (int i = word.length() - 1; i >= 0; i--) {
-            reversed = reversed + word.charAt(i);
+        for (int i = input.length() - 1; i >= 0; i--) {
+            reversed = reversed + input.charAt(i);
         }
 
-        if (word.equals(reversed)) {
-            System.out.println("The string \"" + word + "\" is a palindrome.");
+        if (input.equals(reversed)) {
+            System.out.println("The string \"" + input + "\" is a palindrome.");
         } else {
-            System.out.println("The string \"" + word + "\" is not a palindrome.");
+            System.out.println("The string \"" + input + "\" is not a palindrome.");
         }
     }
 }
 
 Conclusion
 
-Use Case 2 demonstrates how a simple Java program can solve a logical problem using loops and conditional statements.
-It strengthens understanding of string handling and control flow in Java.
+Use Case 3 demonstrates a transformation-based approach to palindrome checking by reversing a string and comparing it with the original value.
+It reinforces concepts such as loops, string manipulation, and conditional logic in Java.
