@@ -1,48 +1,47 @@
 # Palindrome Checker App
-## UC10: Case-Insensitive & Space-Ignored Palindrome Checker
+## UC11: Object-Oriented Palindrome Service
 
 ---
 
 ## Objective
 
-The objective of the Palindrome Checker App is to design and implement a console-based Java application that validates whether a given string is a palindrome while ignoring differences in letter case and spaces.
+The objective of the Palindrome Checker App is to design and implement a console-based Java application that validates whether a given string is a palindrome using an object-oriented approach.
 
-This use case focuses on string preprocessing techniques and strengthens understanding of text normalization, regular expressions, and algorithm implementation using basic data structures.
+This use case focuses on applying Object-Oriented Programming (OOP) principles by encapsulating palindrome logic inside a dedicated service class, thereby improving code organization, maintainability, and reusability.
 
 ---
 
 ## Topics Covered
 
-- String preprocessing
-- Case normalization
-- Removing spaces using regular expressions
-- Two-pointer comparison technique
-- Palindrome checking algorithm
-- Java String manipulation methods
-- Basic array/string data handling
+- Object-Oriented Programming (OOP)
+- Encapsulation
+- Single Responsibility Principle
+- Class and Object creation
+- Method abstraction
+- String processing
+- Two-pointer comparison algorithm
 
 ---
 
 ## Flow of Program
 
-1. Define the input string.
-2. Normalize the string by removing spaces.
-3. Convert all characters to lowercase.
-4. Initialize two pointers at the beginning and end of the string.
-5. Compare characters at both positions.
-6. Move pointers toward the center after each successful comparison.
-7. If all characters match, declare the string a palindrome.
-8. Display the result.
+1. Create a separate `PalindromeChecker` class.
+2. Encapsulate palindrome logic inside the class.
+3. Expose a public method `checkPalindrome()` to perform validation.
+4. Accept or define an input string in the main application.
+5. Create an object of the `PalindromeChecker` class.
+6. Call the `checkPalindrome()` method using the object.
+7. Display whether the string is a palindrome.
 
 ---
 
 ## Working of Use Case
 
-In this use case, the program first preprocesses the input string to ensure accurate palindrome checking. All spaces are removed using regular expressions, and the string is converted to lowercase so that character comparisons become case-insensitive.
+In this use case, palindrome checking functionality is separated into a dedicated service class called `PalindromeChecker`. This class is responsible only for validating whether a string is a palindrome, following the Single Responsibility Principle.
 
-After normalization, the program compares characters from both ends of the string using a two-pointer approach. One pointer starts from the beginning, and the other starts from the end. If characters match, both pointers move inward.
+The main application creates an instance of the service class and invokes the `checkPalindrome()` method. Internally, the method converts the string into a uniform format and compares characters from both ends using a two-pointer technique.
 
-If any mismatch occurs, the string is not a palindrome. If all comparisons succeed, the string is confirmed as a palindrome. This approach ensures that formatting differences such as spaces and letter casing do not affect the result.
+Encapsulation ensures that the internal implementation details remain hidden while providing a simple public interface for palindrome validation. This improves modularity and promotes reusable and maintainable code design.
 
 ---
 
@@ -51,13 +50,13 @@ If any mismatch occurs, the string is not a palindrome. If all comparisons succe
 ### Step 1: Compile the Program
 
 
-javac UseCase10PalindromeCheckerApp.java
+javac UseCase11PalindromeCheckerApp.java
 
 
 ### Step 2: Run the Program
 
 
-java UseCase10PalindromeCheckerApp
+java UseCase11PalindromeCheckerApp
 
 
 ---
@@ -66,9 +65,9 @@ java UseCase10PalindromeCheckerApp
 
 After completing this use case, the learner will be able to:
 
-- Understand string preprocessing techniques
-- Use regular expressions for text manipulation
-- Perform case-insensitive comparisons
-- Implement palindrome checking ignoring formatting differences
-- Apply two-pointer algorithms effectively
-- Improve problem-solving skills using Java string operations
+- Understand encapsulation in object-oriented programming
+- Apply the Single Responsibility Principle in program design
+- Create and use service classes effectively
+- Separate business logic from application logic
+- Implement palindrome checking using reusable components
+- Improve software design using OOP concepts
