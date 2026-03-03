@@ -1,108 +1,73 @@
-Palindrome Checker App – UC7 (Deque-Based Optimized Palindrome Checker)
- Overview
+# Palindrome Checker App
+## UC8: Linked List Based Palindrome Checker
 
-The Palindrome Checker App is a console-based Java application designed to verify whether a given string is a palindrome using different data structure approaches.
+---
 
-Use Case 7 (UC7) implements an optimized palindrome checking technique using a Deque (Double Ended Queue) to compare characters from both ends efficiently without reversing the string.
+## Objective
 
- Objective
+The objective of the Palindrome Checker App is to design and implement a console-based Java application that determines whether a given string is a palindrome using a Singly Linked List data structure.
 
-The goal of this use case is to:
+This use case strengthens understanding of linked list operations, pointer techniques, and efficient algorithm design while reinforcing core programming fundamentals and data structure concepts.
 
-Validate whether a string is a palindrome
+---
 
-Use a Deque for bidirectional comparison
+## Topics Covered
 
-Strengthen understanding of Java collections and data structures
+- Singly Linked List
+- Node creation and traversal
+- Fast and Slow Pointer technique
+- In-place linked list reversal
+- Palindrome checking algorithm
+- Java Object-Oriented Programming concepts
+- Data Structures implementation
 
-Demonstrate optimized data handling techniques
+---
 
- Concept Used
-Deque (Double Ended Queue)
+## Flow of Program
 
-A Deque allows insertion and deletion of elements from both ends:
+1. Define the input string.
+2. Convert each character of the string into nodes of a singly linked list.
+3. Traverse the linked list using fast and slow pointers to find the middle node.
+4. Reverse the second half of the linked list.
+5. Compare nodes from the first half and the reversed second half.
+6. Determine whether all characters match.
+7. Display whether the string is a palindrome.
 
-Front operations → removeFirst()
+---
 
-Rear operations → removeLast()
+## Working of Use Case
 
-This enables direct comparison between the first and last characters.
+In this use case, the input string is first converted into a singly linked list where each node stores a single character. The program then uses the fast and slow pointer technique to efficiently locate the middle of the linked list. The fast pointer moves two nodes at a time while the slow pointer moves one node at a time.
 
- Working Principle
-Flow of Execution
+After reaching the middle, the second half of the linked list is reversed in-place without using additional memory. The program compares the nodes of the first half with the nodes of the reversed second half sequentially.
 
-Insert all characters of the input string into a deque.
+If all corresponding characters match, the string is identified as a palindrome; otherwise, it is not. This method provides an optimized solution using linked list manipulation techniques.
 
-Remove one character from the front.
+---
 
-Remove one character from the rear.
+## Running Procedure
 
-Compare both characters.
+### Step 1: Compile the Program
 
-Repeat until the deque becomes empty or mismatch occurs.
 
-Display palindrome result.
+javac UseCase8PalindromeCheckerApp.java
 
- Data Structure Used
 
-Deque
+### Step 2: Run the Program
 
-Implementation: ArrayDeque (Java Collections Framework)
 
- Project Structure
-PalindromeCheckerApp/
-│
-└── UseCase7PalindromeCheckerApp.java
- Implementation Details
+java UseCase8PalindromeCheckerApp
 
-Language: Java
 
-Application Type: Console-Based
+---
 
-Approach: Deque-Based Comparison
+## Learning Outcome
 
-Optimization: Avoids string reversal
+After completing this use case, the learner will be able to:
 
-▶How to Compile and Run
-Step 1: Compile
-javac UseCase7PalindromeCheckerApp.java
-Step 2: Run
-java UseCase7PalindromeCheckerApp
- Sample Input
-refer
- Sample Output
-Input : refer
-Is Palindrome? : true
- Key Features
-
-Efficient front-to-back comparison
-
-No extra reversal data structure required
-
-Optimized memory usage
-
-Simple and readable implementation
-
-Demonstrates bidirectional traversal
-
- Learning Outcomes
-
-After completing this use case, you will understand:
-
-Deque operations in Java
-
-ArrayDeque implementation
-
-Palindrome validation logic
-
-Optimized algorithm design
-
-Java Collections Framework basics
-
- Author
-
-Developer
-
- Version
-
-Version 7.0 – UC7 Implementation
+- Understand the structure and working of a singly linked list
+- Implement node traversal using references
+- Apply the fast and slow pointer technique
+- Perform in-place reversal of a linked list
+- Design an optimized palindrome checking algorithm
+- Improve problem-solving skills using data structures in Java
