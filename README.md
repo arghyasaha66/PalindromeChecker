@@ -1,47 +1,52 @@
 # Palindrome Checker App
-## UC11: Object-Oriented Palindrome Service
+## UC12: Strategy Pattern for Palindrome Algorithms (Advanced)
 
 ---
 
 ## Objective
 
-The objective of the Palindrome Checker App is to design and implement a console-based Java application that validates whether a given string is a palindrome using an object-oriented approach.
+The objective of the Palindrome Checker App is to design and implement a console-based Java application that validates whether a given string is a palindrome using dynamically selectable algorithms.
 
-This use case focuses on applying Object-Oriented Programming (OOP) principles by encapsulating palindrome logic inside a dedicated service class, thereby improving code organization, maintainability, and reusability.
+This use case demonstrates advanced Object-Oriented Programming concepts by applying the Strategy Design Pattern, allowing different palindrome checking algorithms to be chosen at runtime while promoting flexibility, scalability, and clean code design.
 
 ---
 
 ## Topics Covered
 
-- Object-Oriented Programming (OOP)
-- Encapsulation
-- Single Responsibility Principle
-- Class and Object creation
-- Method abstraction
-- String processing
-- Two-pointer comparison algorithm
+- Interface design in Java
+- Polymorphism
+- Strategy Design Pattern
+- Runtime behavior selection
+- Encapsulation and abstraction
+- Stack data structure
+- Deque data structure
+- Modular software design
 
 ---
 
 ## Flow of Program
 
-1. Create a separate `PalindromeChecker` class.
-2. Encapsulate palindrome logic inside the class.
-3. Expose a public method `checkPalindrome()` to perform validation.
-4. Accept or define an input string in the main application.
-5. Create an object of the `PalindromeChecker` class.
-6. Call the `checkPalindrome()` method using the object.
-7. Display whether the string is a palindrome.
+1. Define a `PalindromeStrategy` interface with a common method for palindrome checking.
+2. Implement multiple strategies such as `StackStrategy` and `DequeStrategy`.
+3. Create a context class to hold and execute the selected strategy.
+4. Inject the desired strategy dynamically at runtime.
+5. Pass the input string to the selected strategy.
+6. Execute the palindrome checking algorithm.
+7. Display the result based on the chosen strategy.
 
 ---
 
 ## Working of Use Case
 
-In this use case, palindrome checking functionality is separated into a dedicated service class called `PalindromeChecker`. This class is responsible only for validating whether a string is a palindrome, following the Single Responsibility Principle.
+In this use case, palindrome checking logic is separated into multiple algorithm implementations using the Strategy Design Pattern. A common interface named `PalindromeStrategy` defines the method `checkPalindrome()`.
 
-The main application creates an instance of the service class and invokes the `checkPalindrome()` method. Internally, the method converts the string into a uniform format and compares characters from both ends using a two-pointer technique.
+Different classes implement this interface using different data structures:
+- `StackStrategy` uses a stack to reverse and compare characters.
+- `DequeStrategy` compares characters from both ends using a deque.
 
-Encapsulation ensures that the internal implementation details remain hidden while providing a simple public interface for palindrome validation. This improves modularity and promotes reusable and maintainable code design.
+A context class manages which strategy is currently active. The main application dynamically injects the desired strategy at runtime, demonstrating polymorphism and flexible behavior selection.
+
+This design allows new palindrome algorithms to be added easily without modifying existing code, making the system extensible and maintainable.
 
 ---
 
@@ -50,13 +55,13 @@ Encapsulation ensures that the internal implementation details remain hidden whi
 ### Step 1: Compile the Program
 
 
-javac UseCase11PalindromeCheckerApp.java
+javac UseCase12PalindromeCheckerApp.java
 
 
 ### Step 2: Run the Program
 
 
-java UseCase11PalindromeCheckerApp
+java UseCase12PalindromeCheckerApp
 
 
 ---
@@ -65,9 +70,9 @@ java UseCase11PalindromeCheckerApp
 
 After completing this use case, the learner will be able to:
 
-- Understand encapsulation in object-oriented programming
-- Apply the Single Responsibility Principle in program design
-- Create and use service classes effectively
-- Separate business logic from application logic
-- Implement palindrome checking using reusable components
-- Improve software design using OOP concepts
+- Understand and implement the Strategy Design Pattern
+- Use interfaces to define common behavior
+- Apply polymorphism for dynamic method execution
+- Design flexible and extensible applications
+- Compare multiple algorithms using interchangeable strategies
+- Strengthen advanced object-oriented programming concepts
