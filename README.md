@@ -1,47 +1,48 @@
 # Palindrome Checker App
-## UC9: Recursive Palindrome Checker
+## UC10: Case-Insensitive & Space-Ignored Palindrome Checker
 
 ---
 
 ## Objective
 
-The objective of the Palindrome Checker App is to design and implement a console-based Java application that validates whether a given string is a palindrome using recursion.
+The objective of the Palindrome Checker App is to design and implement a console-based Java application that validates whether a given string is a palindrome while ignoring differences in letter case and spaces.
 
-This use case focuses on understanding recursive problem-solving techniques, base conditions, and the role of the call stack while strengthening core programming fundamentals and algorithmic thinking.
+This use case focuses on string preprocessing techniques and strengthens understanding of text normalization, regular expressions, and algorithm implementation using basic data structures.
 
 ---
 
 ## Topics Covered
 
-- Recursion
-- Base condition in recursive functions
-- Call stack concept
-- String character comparison
-- Problem decomposition using recursion
-- Java method implementation
-- Algorithm design fundamentals
+- String preprocessing
+- Case normalization
+- Removing spaces using regular expressions
+- Two-pointer comparison technique
+- Palindrome checking algorithm
+- Java String manipulation methods
+- Basic array/string data handling
 
 ---
 
 ## Flow of Program
 
 1. Define the input string.
-2. Call a recursive method with starting and ending indices.
-3. Compare characters at the start and end positions.
-4. If characters match, make a recursive call moving inward.
-5. Continue recursion until the base condition is reached.
-6. Base condition stops recursion when indices meet or cross.
-7. Display whether the string is a palindrome.
+2. Normalize the string by removing spaces.
+3. Convert all characters to lowercase.
+4. Initialize two pointers at the beginning and end of the string.
+5. Compare characters at both positions.
+6. Move pointers toward the center after each successful comparison.
+7. If all characters match, declare the string a palindrome.
+8. Display the result.
 
 ---
 
 ## Working of Use Case
 
-In this use case, the palindrome check is performed using recursion. The program compares the first and last characters of the string. If they match, the method calls itself with updated indices that move toward the center of the string.
+In this use case, the program first preprocesses the input string to ensure accurate palindrome checking. All spaces are removed using regular expressions, and the string is converted to lowercase so that character comparisons become case-insensitive.
 
-Each recursive call is stored in the call stack until the base condition is reached. The base condition occurs when the start index becomes greater than or equal to the end index, indicating that all characters have been successfully matched.
+After normalization, the program compares characters from both ends of the string using a two-pointer approach. One pointer starts from the beginning, and the other starts from the end. If characters match, both pointers move inward.
 
-If any pair of characters does not match during recursion, the method immediately returns false and terminates further recursive calls. Otherwise, the recursion continues until the palindrome condition is verified.
+If any mismatch occurs, the string is not a palindrome. If all comparisons succeed, the string is confirmed as a palindrome. This approach ensures that formatting differences such as spaces and letter casing do not affect the result.
 
 ---
 
@@ -50,13 +51,13 @@ If any pair of characters does not match during recursion, the method immediatel
 ### Step 1: Compile the Program
 
 
-javac UseCase9PalindromeCheckerApp.java
+javac UseCase10PalindromeCheckerApp.java
 
 
 ### Step 2: Run the Program
 
 
-java UseCase9PalindromeCheckerApp
+java UseCase10PalindromeCheckerApp
 
 
 ---
@@ -65,9 +66,9 @@ java UseCase9PalindromeCheckerApp
 
 After completing this use case, the learner will be able to:
 
-- Understand recursion and its practical applications
-- Identify and implement base conditions
-- Explain the role of the call stack in recursive execution
-- Solve problems by breaking them into smaller subproblems
-- Implement palindrome checking using recursive logic
-- Improve logical thinking and algorithm design skills
+- Understand string preprocessing techniques
+- Use regular expressions for text manipulation
+- Perform case-insensitive comparisons
+- Implement palindrome checking ignoring formatting differences
+- Apply two-pointer algorithms effectively
+- Improve problem-solving skills using Java string operations
