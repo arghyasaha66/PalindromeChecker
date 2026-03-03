@@ -1,99 +1,95 @@
-Palindrome Checker App – UC5
-Use Case 5: Stack-Based Palindrome Checker
+Palindrome Checker App (UC6 – Queue + Stack)
+Overview
+
+This console-based Java application checks whether a given string is a palindrome using two data structures: Queue and Stack.
+
+The goal of this use case is to demonstrate the difference between FIFO (First In First Out) and LIFO (Last In First Out) and how both structures can be used together to validate symmetric strings.
+
 Objective
 
-The objective of Use Case 5 (UC5) is to validate whether a given string is a palindrome using a Stack data structure.
-This use case demonstrates how the Last In First Out (LIFO) principle of a stack can be applied to reverse a string and perform palindrome validation.
+Practice core Java programming concepts
 
-Description
+Understand how Queue (FIFO) works
 
-In this use case, each character of the input string is pushed onto a stack.
-Since a stack follows the LIFO principle, popping characters from the stack retrieves them in reverse order.
-These popped characters are compared with the original string characters to determine whether the string is a palindrome.
+Understand how Stack (LIFO) works
 
-Flow of Execution
+Perform logical comparison using two data structures
 
-Program execution starts from the main() method.
+Strengthen understanding of palindrome logic
 
-A string value is assigned to the input variable.
+How It Works
 
-Each character of the string is pushed into the stack.
+A string input is defined in the program.
 
-The program iterates through the original string again.
+Each character of the string is:
 
-Characters are popped from the stack and compared.
+Enqueued into a Queue (FIFO)
 
-If a mismatch is found, the string is not a palindrome.
+Pushed into a Stack (LIFO)
 
-The result is printed on the console.
+Characters are removed:
 
-Program execution ends.
+From the front of the Queue
 
-Input
+From the top of the Stack
 
-String value: "noon"
+The characters are compared one by one.
 
-Output
+If all characters match, the string is a palindrome.
 
-Displays whether the given string is a palindrome or not.
+This works because:
 
-Example:
+Queue returns characters in original order.
 
-Input : noon
-Is Palindrome? : true
+Stack returns characters in reverse order.
 
-Key Concepts Used
+If both match completely, the string reads the same forward and backward.
 
-Class
+Technologies Used
 
-Main Method
+Java
 
-Static Keyword
+Queue (LinkedList implementation)
 
 Stack
 
-Push Operation
+Basic control structures (loops, conditionals)
 
-Pop Operation
+Project Structure
+UseCase6PalindromeCheckerApp.java
+README.md
+How to Compile and Run
+Compile
+javac UseCase6PalindromeCheckerApp.java
+Run
+java UseCase6PalindromeCheckerApp
+Sample Output
+Input : civic
+Is Palindrome? : true
+Key Concepts Covered
 
-For-Each Loop
+FIFO vs LIFO behavior
 
-Conditional Statement
+Enqueue and Dequeue operations
 
-Console Output (System.out.println)
+Push and Pop operations
 
-Data Structure Used
+Logical comparison using loops
 
-Stack (java.util.Stack)
+Basic boolean flag handling
 
-Source Code Reference
-import java.util.Stack;
+Learning Outcome
 
-public class uc5 {
-public static void main(String[] args) {
+After completing this use case, you should be comfortable with:
 
-        String input = "noon";
-        Stack<Character> stack = new Stack<>();
+Implementing Queue and Stack in Java
 
-        for (char c : input.toCharArray()) {
-            stack.push(c);
-        }
+Understanding how different data structures behave
 
-        boolean isPalindrome = true;
+Applying data structures to
+solve real logical problems
 
-        for (char c : input.toCharArray()) {
-            if (c != stack.pop()) {
-                isPalindrome = false;
-                break;
-            }
-        }
+Author
 
-        System.out.println("Input : " + input);
-        System.out.println("Is Palindrome? : " + isPalindrome);
-    }
-}
-
-Conclusion
-
-Use Case 5 demonstrates how a stack can be effectively used to validate a palindrome by leveraging its LIFO behavior.
-This approach clearly maps stack operations to string reversal logic and strengthens understanding of data structures in Java.
+Developer
+Version 6.0
