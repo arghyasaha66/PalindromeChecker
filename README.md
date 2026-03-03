@@ -1,95 +1,108 @@
-Palindrome Checker App (UC6 – Queue + Stack)
-Overview
+Palindrome Checker App – UC7 (Deque-Based Optimized Palindrome Checker)
+ Overview
 
-This console-based Java application checks whether a given string is a palindrome using two data structures: Queue and Stack.
+The Palindrome Checker App is a console-based Java application designed to verify whether a given string is a palindrome using different data structure approaches.
 
-The goal of this use case is to demonstrate the difference between FIFO (First In First Out) and LIFO (Last In First Out) and how both structures can be used together to validate symmetric strings.
+Use Case 7 (UC7) implements an optimized palindrome checking technique using a Deque (Double Ended Queue) to compare characters from both ends efficiently without reversing the string.
 
-Objective
+ Objective
 
-Practice core Java programming concepts
+The goal of this use case is to:
 
-Understand how Queue (FIFO) works
+Validate whether a string is a palindrome
 
-Understand how Stack (LIFO) works
+Use a Deque for bidirectional comparison
 
-Perform logical comparison using two data structures
+Strengthen understanding of Java collections and data structures
 
-Strengthen understanding of palindrome logic
+Demonstrate optimized data handling techniques
 
-How It Works
+ Concept Used
+Deque (Double Ended Queue)
 
-A string input is defined in the program.
+A Deque allows insertion and deletion of elements from both ends:
 
-Each character of the string is:
+Front operations → removeFirst()
 
-Enqueued into a Queue (FIFO)
+Rear operations → removeLast()
 
-Pushed into a Stack (LIFO)
+This enables direct comparison between the first and last characters.
 
-Characters are removed:
+ Working Principle
+Flow of Execution
 
-From the front of the Queue
+Insert all characters of the input string into a deque.
 
-From the top of the Stack
+Remove one character from the front.
 
-The characters are compared one by one.
+Remove one character from the rear.
 
-If all characters match, the string is a palindrome.
+Compare both characters.
 
-This works because:
+Repeat until the deque becomes empty or mismatch occurs.
 
-Queue returns characters in original order.
+Display palindrome result.
 
-Stack returns characters in reverse order.
+ Data Structure Used
 
-If both match completely, the string reads the same forward and backward.
+Deque
 
-Technologies Used
+Implementation: ArrayDeque (Java Collections Framework)
 
-Java
+ Project Structure
+PalindromeCheckerApp/
+│
+└── UseCase7PalindromeCheckerApp.java
+ Implementation Details
 
-Queue (LinkedList implementation)
+Language: Java
 
-Stack
+Application Type: Console-Based
 
-Basic control structures (loops, conditionals)
+Approach: Deque-Based Comparison
 
-Project Structure
-UseCase6PalindromeCheckerApp.java
-README.md
-How to Compile and Run
-Compile
-javac UseCase6PalindromeCheckerApp.java
-Run
-java UseCase6PalindromeCheckerApp
-Sample Output
-Input : civic
+Optimization: Avoids string reversal
+
+▶How to Compile and Run
+Step 1: Compile
+javac UseCase7PalindromeCheckerApp.java
+Step 2: Run
+java UseCase7PalindromeCheckerApp
+ Sample Input
+refer
+ Sample Output
+Input : refer
 Is Palindrome? : true
-Key Concepts Covered
+ Key Features
 
-FIFO vs LIFO behavior
+Efficient front-to-back comparison
 
-Enqueue and Dequeue operations
+No extra reversal data structure required
 
-Push and Pop operations
+Optimized memory usage
 
-Logical comparison using loops
+Simple and readable implementation
 
-Basic boolean flag handling
+Demonstrates bidirectional traversal
 
-Learning Outcome
+ Learning Outcomes
 
-After completing this use case, you should be comfortable with:
+After completing this use case, you will understand:
 
-Implementing Queue and Stack in Java
+Deque operations in Java
 
-Understanding how different data structures behave
+ArrayDeque implementation
 
-Applying data structures to
-solve real logical problems
+Palindrome validation logic
 
-Author
+Optimized algorithm design
+
+Java Collections Framework basics
+
+ Author
 
 Developer
-Version 6.0
+
+ Version
+
+Version 7.0 – UC7 Implementation
