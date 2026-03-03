@@ -1,52 +1,54 @@
 # Palindrome Checker App
-## UC12: Strategy Pattern for Palindrome Algorithms (Advanced)
+## UC13: Performance Comparison
 
 ---
 
 ## Objective
 
-The objective of the Palindrome Checker App is to design and implement a console-based Java application that validates whether a given string is a palindrome using dynamically selectable algorithms.
+The objective of the Palindrome Checker App is to design and implement a console-based Java application that compares the performance of multiple palindrome checking algorithms.
 
-This use case demonstrates advanced Object-Oriented Programming concepts by applying the Strategy Design Pattern, allowing different palindrome checking algorithms to be chosen at runtime while promoting flexibility, scalability, and clean code design.
+This use case focuses on analyzing algorithm efficiency by measuring execution time, helping learners understand how different data structures and approaches impact program performance while strengthening core programming and analytical skills.
 
 ---
 
 ## Topics Covered
 
-- Interface design in Java
-- Polymorphism
-- Strategy Design Pattern
-- Runtime behavior selection
-- Encapsulation and abstraction
-- Stack data structure
-- Deque data structure
-- Modular software design
+- Algorithm performance comparison
+- Execution time measurement using `System.nanoTime()`
+- Two-pointer palindrome algorithm
+- Stack-based palindrome checking
+- Deque-based palindrome checking
+- Time complexity awareness
+- Performance evaluation techniques in Java
 
 ---
 
 ## Flow of Program
 
-1. Define a `PalindromeStrategy` interface with a common method for palindrome checking.
-2. Implement multiple strategies such as `StackStrategy` and `DequeStrategy`.
-3. Create a context class to hold and execute the selected strategy.
-4. Inject the desired strategy dynamically at runtime.
-5. Pass the input string to the selected strategy.
-6. Execute the palindrome checking algorithm.
-7. Display the result based on the chosen strategy.
+1. Define an input string for palindrome testing.
+2. Execute the Two-Pointer palindrome algorithm.
+3. Capture execution start and end time using `System.nanoTime()`.
+4. Calculate total execution time.
+5. Repeat the process for Stack-based palindrome checking.
+6. Repeat the process for Deque-based palindrome checking.
+7. Display results along with execution times.
+8. Compare performance among algorithms.
 
 ---
 
 ## Working of Use Case
 
-In this use case, palindrome checking logic is separated into multiple algorithm implementations using the Strategy Design Pattern. A common interface named `PalindromeStrategy` defines the method `checkPalindrome()`.
+In this use case, multiple palindrome checking algorithms are executed sequentially to evaluate their performance. Each algorithm processes the same input string to ensure fair comparison.
 
-Different classes implement this interface using different data structures:
-- `StackStrategy` uses a stack to reverse and compare characters.
-- `DequeStrategy` compares characters from both ends using a deque.
+Before executing an algorithm, the program records the start time using `System.nanoTime()`. After execution, the end time is recorded, and the difference between the two values represents the execution duration in nanoseconds.
 
-A context class manages which strategy is currently active. The main application dynamically injects the desired strategy at runtime, demonstrating polymorphism and flexible behavior selection.
+The following algorithms are compared:
 
-This design allows new palindrome algorithms to be added easily without modifying existing code, making the system extensible and maintainable.
+- Two-Pointer Method: Compares characters from both ends directly.
+- Stack Method: Pushes characters onto a stack and compares while popping.
+- Deque Method: Uses double-ended queue operations to compare front and rear characters.
+
+The program then displays whether each algorithm identified the palindrome correctly along with its execution time, enabling performance analysis.
 
 ---
 
@@ -55,13 +57,13 @@ This design allows new palindrome algorithms to be added easily without modifyin
 ### Step 1: Compile the Program
 
 
-javac UseCase12PalindromeCheckerApp.java
+javac UseCase13PalindromeCheckerApp.java
 
 
 ### Step 2: Run the Program
 
 
-java UseCase12PalindromeCheckerApp
+java UseCase13PalindromeCheckerApp
 
 
 ---
@@ -70,9 +72,9 @@ java UseCase12PalindromeCheckerApp
 
 After completing this use case, the learner will be able to:
 
-- Understand and implement the Strategy Design Pattern
-- Use interfaces to define common behavior
-- Apply polymorphism for dynamic method execution
-- Design flexible and extensible applications
-- Compare multiple algorithms using interchangeable strategies
-- Strengthen advanced object-oriented programming concepts
+- Measure program execution time using `System.nanoTime()`
+- Compare multiple algorithms objectively
+- Understand performance differences between data structures
+- Analyze algorithm efficiency in practical scenarios
+- Apply benchmarking concepts in Java programs
+- Improve analytical and optimization skills in software development
